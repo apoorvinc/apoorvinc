@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Apoorv Gupta 👋
 
-<!--
-**apoorvinc/apoorvinc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm a Data Scientist and AI/ML Engineer passionate about building scalable machine learning systems, optimizing inference pipelines, and solving complex engineering challenges across the AI lifecycle.
 
-Here are some ideas to get you started:
+My work spans:
+- 🤖 Large Language Models (LLMs) and Generative AI
+- 📊 Data Science and Predictive Analytics
+- ⚡ ML Inference Engineering and Performance Optimization
+- 🚀 GPU Profiling and Acceleration (Nsight Systems, Nsight Compute)
+- 🔍 Root Cause Analysis (RCA) and Early Warning Systems
+- 🏗️ MLOps, Automation, and AI Infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Currently Working On
+- AI governance and observability solutions
+- ML performance profiling and optimization
+- Inference engineering and model serving workflows
+- Automation systems for AI-powered products
+- Scalable data-driven decision platforms
+
+## Technical Interests
+```text
+Python • Machine Learning • Deep Learning
+LLMs • Generative AI • NLP
+PyTorch • Data Science
+Linux • GPU Computing
+MLOps • Model Serving
+Performance Engineering
+Cloud & Distributed Systems
